@@ -3,12 +3,13 @@ export const DICTIONARY = {
     brandName: 'مجموعة العقاد للاستشارات والاستثمارات المالية',
     brandSubtitle: 'خبراء الاستشارات المالية والتخطيط الاستراتيجي للثروات',
     nav: {
+      articles: 'الأبحاث والمقالات',
       sectors: 'مجالات الاستثمار والاستشارة',
       portfolio: 'الصفقات والمحفظة المالية',
-      experts: 'هيئة الخبراء',
-      calculator: 'حاسبة المحفظة والعائد',
+      calculator: 'الحاسبات المالية',
       governance: 'الحوكمة والتحوط',
-      testimonials: 'آراء الشركاء',
+      about: 'عن المجموعة',
+      faq: 'الأسئلة الشائعة',
       contact: 'طلب استشارة مالية'
     },
     hero: {
@@ -193,22 +194,23 @@ export const DICTIONARY = {
     brandName: 'El Akkad Financial & Investment Group',
     brandSubtitle: 'Investment Experts & Strategic Wealth Advisory',
     nav: {
+      articles: 'Research & Articles',
       sectors: 'Financial Services',
       portfolio: 'Track Record & Deals',
-      experts: 'Board of Experts',
-      calculator: 'Portfolio Modeler',
+      calculator: 'Financial Tools',
       governance: 'Governance & Risk',
-      testimonials: 'Testimonials',
+      about: 'About Us',
+      faq: 'FAQ',
       contact: 'Book Advisory'
     },
     hero: {
       kicker: 'Premier Financial Advisory & Investment Banking House',
       headline: 'Architecting High-Alpha Financial Investments & Enduring Wealth',
-      subheadline: 'El Akkad Group convenes an independent panel of investment bankers, CFA portfolio managers, and M&A strategists directing private capital into high-yield, risk-hedged financial vehicles and corporate growth platforms.',
+      subheadline: 'El Akkad Group convenes an independent panel of investment bankers, CFA charterholders, and M&A strategists guiding private capital toward high-yield, risk-hedged financial structures and corporate growth platforms.',
       ctaPrimary: 'Schedule Financial Advisory Briefing',
       ctaSecondary: 'Review Financial Deals & Track Record',
       ctaBrochure: 'Download 2026 Financial Dossier',
-      reputation: 'Licensed financial advisory, wealth structuring, and asset management operating under international fiduciary governance standards.'
+      reputation: 'Licensed financial advisory, wealth structuring, and institutional portfolio planning operating under international fiduciary governance standards.'
     },
     sectors: {
       title: 'Strategic Financial Services & Investments',
@@ -228,8 +230,8 @@ export const DICTIONARY = {
         },
         {
           num: '03',
-          title: 'Multi-Asset Wealth & Portfolio Management',
-          desc: 'Bespoke multi-asset portfolios designed for family offices and institutional treasuries, delivering consistent quarterly distributions and multi-generational wealth shielding.',
+          title: 'Multi-Asset Wealth & Portfolio Planning',
+          desc: 'Bespoke multi-asset portfolio frameworks designed for family offices and institutional treasuries, targeting consistent quarterly distributions and multi-generational wealth shielding.',
           features: ['Dynamic Macro Multi-Market Allocation', 'Systematic Quarterly Cash Dividends', 'Currency & Inflation Hedging Protocols']
         },
         {
@@ -246,7 +248,7 @@ export const DICTIONARY = {
       allTab: 'All Financial Deals',
       realEstateTab: 'Debt Markets & Sukuk',
       peTab: 'Private Equity',
-      infraTab: 'Asset Management & Hedging',
+      infraTab: 'Asset Allocation & Hedging',
       viewDetails: 'View Deal Thesis & Financials',
       irrLabel: 'Realized IRR',
       sizeLabel: 'Deal Size',
@@ -350,7 +352,7 @@ export const DICTIONARY = {
       bracket4: '+$15M USD (Institutional / Family Office)',
       targetSectorLabel: 'Primary Focus Service',
       targetSectorPlaceholder: 'Select Financial Service',
-      sectorOption1: 'Wealth & Multi-Asset Portfolio Management',
+      sectorOption1: 'Wealth & Multi-Asset Portfolio Planning',
       sectorOption2: 'Private Equity Buyouts & M&A Co-investments',
       sectorOption3: 'Sukuk & Corporate Debt Structuring',
       sectorOption4: 'Certified Feasibility Studies & Enterprise Valuation',

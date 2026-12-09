@@ -2,6 +2,18 @@ export type Language = 'ar' | 'en';
 
 export type InvestmentSector = 'asset-management' | 'private-equity' | 'capital-markets' | 'advisory';
 
+export type AppRoute =
+  | { view: 'home' }
+  | { view: 'articles' }
+  | { view: 'article'; slug: string }
+  | { view: 'glossary' }
+  | { view: 'contact' }
+  | { view: 'about' }
+  | { view: 'faq' }
+  | { view: 'privacy' }
+  | { view: 'terms' }
+  | { view: 'disclaimer' };
+
 export interface DealItem {
   id: string;
   titleAr: string;
@@ -66,4 +78,64 @@ export interface ConsultationRequest {
   targetSector: string;
   preferredContact: 'virtual' | 'call' | 'memo';
   notes: string;
+}
+
+export type ArticleCategory = 'sukuk' | 'valuation' | 'ma' | 'hedging';
+
+export interface ArticleSection {
+  headingAr: string;
+  headingEn: string;
+  paragraphsAr: string[];
+  paragraphsEn: string[];
+  bulletsAr?: string[];
+  bulletsEn?: string[];
+}
+
+export interface ArticleItem {
+  slug: string;
+  category: ArticleCategory;
+  categoryLabelAr: string;
+  categoryLabelEn: string;
+  titleAr: string;
+  titleEn: string;
+  excerptAr: string;
+  excerptEn: string;
+  authorAr: string;
+  authorEn: string;
+  publishedAt: string;
+  updatedAt: string;
+  readTimeMinutes: number;
+  image: string;
+  pullQuoteAr: string;
+  pullQuoteEn: string;
+  keyTakeawaysAr: string[];
+  keyTakeawaysEn: string[];
+  metricsSummary: {
+    labelAr: string;
+    labelEn: string;
+    value: string;
+  }[];
+  sections: ArticleSection[];
+}
+
+export interface FaqItem {
+  id: string;
+  categoryAr: string;
+  categoryEn: string;
+  questionAr: string;
+  questionEn: string;
+  answerAr: string;
+  answerEn: string;
+}
+
+export interface GlossaryItem {
+  id: string;
+  termAr: string;
+  termEn: string;
+  acronym?: string;
+  categoryAr: string;
+  categoryEn: string;
+  definitionAr: string;
+  definitionEn: string;
+  formulaOrBenchmark?: string;
 }

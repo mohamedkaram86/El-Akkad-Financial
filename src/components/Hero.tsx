@@ -20,7 +20,7 @@ export const Hero: React.FC<HeroProps> = ({ lang, onOpenConsultation, onOpenBroc
       <div className="absolute inset-0 z-0">
         <img
           src={heroTowerImg}
-          alt="El Akkad Investment Group Headquarters Tower"
+          alt="El Akkad Financial & Investment Group Advisory Portal"
           referrerPolicy="no-referrer"
           className="w-full h-full object-cover object-center scale-105 transform motion-safe:transition-transform duration-1000"
         />

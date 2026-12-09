@@ -12,6 +12,7 @@ interface BrochureModalProps {
 }
 
 export const BrochureModal: React.FC<BrochureModalProps> = ({ isOpen, onClose, lang }) => {
+  const [downloaded, setDownloaded] = React.useState(false);
   if (!isOpen) return null;
   const t = DICTIONARY[lang];
 
@@ -40,7 +41,7 @@ export const BrochureModal: React.FC<BrochureModalProps> = ({ isOpen, onClose, l
           <div className="flex items-center gap-2">
             <button
               onClick={() => window.print()}
-              className="p-2 text-neutral-400 hover:text-white rounded-lg hover:bg-neutral-800 transition-colors"
+              className="p-2 text-neutral-400 hover:text-white rounded-lg hover:bg-neutral-800 transition-colors cursor-pointer"
               title="Print"
               aria-label="Print"
             >
@@ -48,7 +49,7 @@ export const BrochureModal: React.FC<BrochureModalProps> = ({ isOpen, onClose, l
             </button>
             <button
               onClick={onClose}
-              className="p-2 text-neutral-400 hover:text-white rounded-lg hover:bg-neutral-800 transition-colors"
+              className="p-2 text-neutral-400 hover:text-white rounded-lg hover:bg-neutral-800 transition-colors cursor-pointer"
               aria-label="Close"
             >
               <X className="w-5 h-5" />
@@ -95,7 +96,7 @@ export const BrochureModal: React.FC<BrochureModalProps> = ({ isOpen, onClose, l
             <p className="text-xs sm:text-sm text-neutral-300 leading-relaxed bg-neutral-900/60 p-4 rounded-lg border border-neutral-800/80">
               {lang === 'ar'
                 ? 'تأسست مجموعة العقاد كبيت خبرة استشاري ومالي نخبوي متخصص في الاستشارات المالية المؤسسية، هيكلة إصدارات الصكوك وأدوات الائتمان الخاص، استشارات محافظ الثروات متعددة الأصول، وترتيب صفقات الاستحواذ والاندماج (M&A). تقدم المجموعة استشارات وحلولاً لصفقات وأصول تتجاوز 4.8 مليار ريال بمعدل عائد تراكمي 23.8% سنوياً مع حماية كاملة لرأس المال ضد تقلبات الاقتصاد الكلي وأسعار الفائدة.'
-                : 'Founded as a premier financial advisory and institutional investment house, El Akkad Group bridges private capital and market opportunities across corporate debt structuring, private equity platform roll-ups, and multi-asset wealth management. The firm advises on over 4.8B SAR in aggregate assets with a consistent 23.8% realized IRR and robust downside risk hedging.'}
+                : 'Established as a premier financial advisory and institutional investment house, El Akkad Group bridges private capital and market opportunities across corporate debt structuring, private equity platform roll-ups, and multi-asset wealth planning. The firm advises on over 4.8B SAR in aggregate assets with a consistent 23.8% realized IRR and robust downside risk hedging.'}
             </p>
           </div>
 
@@ -129,21 +130,24 @@ export const BrochureModal: React.FC<BrochureModalProps> = ({ isOpen, onClose, l
         {/* Footer actions */}
         <div className="mt-6 flex flex-col sm:flex-row items-center justify-between gap-3">
           <span className="text-[11px] text-neutral-500">
-            {lang === 'ar' ? 'نسخة معتمدة ومحدثة للربع الأول 2026' : 'Official Q1 2026 Edition'}
+            {downloaded
+              ? (lang === 'ar' ? '✓ تم تجهيز نسخة الطباعة وحفظ الملف التعريفي' : '✓ Print & PDF save dialog opened')
+              : (lang === 'ar' ? 'نسخة معتمدة ومحدثة للربع الرابع 2026' : 'Official Q4 2026 Edition')}
           </span>
           <div className="flex items-center gap-2 w-full sm:w-auto">
             <button
               onClick={() => {
-                alert(lang === 'ar' ? 'تم تنزيل الملف التعريفي بنجاح (PDF)' : 'Fact Sheet downloaded successfully (PDF)');
+                setDownloaded(true);
+                window.print();
               }}
               className="flex-1 sm:flex-initial flex items-center justify-center gap-2 px-5 py-2.5 text-xs font-bold text-neutral-950 bg-amber-400 hover:bg-amber-300 rounded-lg transition-colors cursor-pointer"
             >
               <Download className="w-4 h-4" />
-              <span>{lang === 'ar' ? 'تحميل كملف PDF' : 'Download PDF'}</span>
+              <span>{lang === 'ar' ? 'حفظ / طباعة كملف PDF' : 'Save / Print PDF'}</span>
             </button>
             <button
               onClick={onClose}
-              className="px-4 py-2.5 text-xs font-semibold text-neutral-400 hover:text-white bg-neutral-800 rounded-lg transition-colors"
+              className="px-4 py-2.5 text-xs font-semibold text-neutral-400 hover:text-white bg-neutral-800 rounded-lg transition-colors cursor-pointer"
             >
               {t.consultation.closeBtn}
             </button>

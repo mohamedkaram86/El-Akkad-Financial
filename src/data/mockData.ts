@@ -92,7 +92,7 @@ export const DEALS_DATA: DealItem[] = [
     titleEn: 'Green Sukuk & Sustainable Infrastructure SPV',
     sector: 'asset-management',
     sectorLabelAr: 'تخطيط أصول وصكوك خضراء',
-    sectorLabelEn: 'Green Assets & SPV Management',
+    sectorLabelEn: 'Green Assets & SPV Structuring',
     locationAr: 'محفظة الطاقة النظيفة الإقليمية',
     locationEn: 'Regional Clean Energy Belts',
     image: infrastructureImg,
@@ -234,7 +234,7 @@ export const STATS_METRICS = [
     value: '+4.8B',
     unitAr: 'ريال سعودي',
     unitEn: 'SAR AUM & Advisory Deals',
-    labelAr: 'حجم الأصول والصفقات المالية المدارة',
+    labelAr: 'حجم الأصول والصفقات المالية الاستشارية',
     labelEn: 'Total Assets & Deals Under Advisory'
   },
   {
