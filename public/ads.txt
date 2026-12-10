@@ -1,3 +1,1 @@
-# Google AdSense Authorized Digital Sellers file for el-akkad.org
-# Replace pub-0000000000000000 below with your Google AdSense Publisher ID (e.g. pub-1234567890123456) and uncomment the line:
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-3353249988333681, DIRECT, f08c47fec0942fa0
